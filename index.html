@@ -7,18 +7,19 @@
     <title>Kakaobönan - Chokladpraliner</title>
 
     <!-- Faviconlänkar -->
-    <link rel="icon" type="image/x-icon" href="">
-    <link rel="icon" type="image/png" sizes="32x32" href="">
-    <link rel="apple-touch-icon" type="image/png" href="">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" type="image/png" href="images/apple-touch-icon.png">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <!-- Header -->
     <header class="header">
         <div class="container header-inner">
-            <a href="index.html" class="logo">Kakaobönan</a>
+            <a href="/" class="logo"><img src="images/logo.svg" width="270" height="40" alt="Logotyp Kakaobönan"></a>
 
             <nav id="main-nav">
                 <ul>
@@ -32,40 +33,52 @@
     </header>
 
     <main>
+        <!-- Hero -->
         <section class="hero">
-            <div class="container">
+            <picture class="hero-image">
+                <source media="(max-width: 600px)" srcset="images/hero-mobile.jpg" type="image/jpg">
+                <img src="images/hero.jpg" width="1920" height="1080" alt="Chokladtryffel" fetchpriority="high">
+            </picture>
+            <div class="container hero-content">
                 <h1>Handgjorda praliner med unika smaker</h1>
                 <a href="#sortiment" class="btn">Utforska vårt sortiment</a>
             </div>
         </section>
 
+        <!-- Content -->
         <section id="sortiment" class="lighter-section">
             <div class="container">
                 <h2>Utvalda praliner</h2>
                 <div class="card-grid">
                     <article class="card">
-                        <h3>Testpralin</h3>
-                        <p>Testbeskrivning av pralin</p>
-                        <p>45 kr / st</p>
+                        <img src="images/pralin-1.jpg" width="800" height="800" alt="Pralin med nougat">
+                        <h3>Nougat</h3>
+                        <p>Len hasselnötsnougat täckt i ett tunt skal av ekologisk mjölkchoklad och handdekorerad med
+                            mörk choklad.</p>
+                        <p class="price">44 kr / st</p>
                     </article>
 
                     <article class="card">
-                        <h3>Testpralin</h3>
-                        <p>Testbeskrivning av pralin</p>
-                        <p>45 kr / st</p>
+                        <img src="images/pralin-4.jpg" width="800" height="800" alt="Pralinkula med hasselnöt">
+                        <h3>Hasselnöt</h3>
+                        <p>Krämig gianduja på långsamt rostade hasselnötter, toppad med en karamelliserad hasselnöt i
+                            mörk choklad.</p>
+                        <p class="price">44 kr / st</p>
                     </article>
 
                     <article class="card">
-                        <h3>Testpralin</h3>
-                        <p>Testbeskrivning av pralin</p>
-                        <p>45 kr / st</p>
+                        <img src="images/pralin-3.jpg" width="800" height="800" alt="Pralinkula med kaffe">
+                        <h3>Kaffe</h3>
+                        <p>Intensiv mörk chokladganache smaksatt med nymalet specialkaffe och rullad i finaste
+                            kakaopulver.</p>
+                        <p class="price">45 kr / st</p>
                     </article>
                 </div>
             </div>
         </section>
 
         <section>
-            <div class="container">
+            <div class="container centred-section">
                 <h2>Vårt hantverk</h2>
                 <p>Varje pralin är unik och tillverkad med de bästa råvarorna från runt om i världen.</p>
                 <p>Besök oss i butik för att ta del av hela vårt chokladutbud.</p>
@@ -74,6 +87,7 @@
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="footer-contact">
             <h3>Kakaobönan</h3>
