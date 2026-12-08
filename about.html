@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kakaobönan - Om oss</title>
+
+    <!-- Faviconlänkar -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" type="image/png" href="images/apple-touch-icon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><img src="images/logo.svg" width="270" height="40"
+                    alt="Logotyp Kakaobönan"></a>
+
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="products.html">Produkter</a></li>
+                    <li><a href="news.html">Nyheter</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="ai.html">AI</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header-section">
+            <div class="container centred-section">
+                <h1>Om Kakaobönan</h1>
+                <p>Kakaobönan grundades 2021 på Linnégatan i Göteborg med visionen att förena klassiskt konditorhantverk
+                    med rena, ekologiska råvaror.</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="lighter-section">
+            <div class="container">
+                <h2>Vår personal</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Elin Lindqvist</h3>
+                        <p class="title">Grundare</p>
+                        <p>Utbildad konditor med tio års erfarenhet av chokladhantverk och smaksättning.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Marcus Berg</h3>
+                        <p class="title">Konditor och inköp</p>
+                        <p>Ansvarar för rostningsprofiler och direktkontakt med våra utvalda kakaoodlare.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Sara Ljung</h3>
+                        <p class="title">Butiksansvarig</p>
+                        <p>Hjälper dig att sätta ihop presentaskar i butiken och håller i våra kvällsprovningar.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="container-contact">
+                    <h2>Kontakta oss</h2>
+                    <p>Har du frågor om våra produkter, vill boka en chokladprovning eller beställa presentaskar till
+                        företaget? Skicka en förfrågan nedan.</p>
+
+                    <form id="contact-form" autocomplete="on">
+                        <label for="contact-name">Namn</label>
+                        <input id="contact-name" name="contact-name" type="text">
+
+                        <label for="contact-email">E-post</label>
+                        <input id="contact-email" name="contact-email" type="email">
+
+                        <label for="contact-message">Meddelande</label>
+                        <textarea id="contact-message" name="contact-message" rows="5"></textarea>
+
+                        <button type="submit" id="contact-btn" class="btn">Skicka meddelande</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-contact">
+            <img src="images/logo.svg" width="270" height="40" alt="Logotyp Kakaobönan">
+            <p>Linnégatan 8 · <a href="tel:0310000000">031 000 00 00</a></p>
+            <a href="mailto:info@kakaobonan.com">info@kakaobonan.com</a>
+        </div>
+    </footer>
+</body>
+
+</html>

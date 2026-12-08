@@ -182,7 +182,9 @@ section {
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
-.price {
+.price,
+.date,
+.title {
     margin-top: auto;
     margin-bottom: 0;
     font-weight: 600;
@@ -198,10 +200,37 @@ section {
     aspect-ratio: 16 / 10;
 }
 
-.date {
-    margin-top: auto;
-    margin-bottom: 0;
-    font-weight: 600;
+/* FORM */
+.container-contact {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 0.8rem;
+    min-height: 44px;
+    font-size: 18px;
+    border: 1px solid #D9D9D9;
+    cursor: text;
+    margin-top: 1px;
+    margin-bottom: 0.9rem;
+}
+
+#contact-btn {
+    background-color: #fcfaf8;
+    width: 100%;
+}
+
+#contact-btn:hover {
+    background-color: #4E4145;
+    color: #fcfaf8;
 }
 
 /* FOOTER */
@@ -245,10 +274,7 @@ section {
         padding-top: 7rem;
     }
 
-    .card-grid {
-        grid-template-columns: 1fr;
-    }
-
+    .card-grid,
     .news-grid {
         grid-template-columns: 1fr;
     }
