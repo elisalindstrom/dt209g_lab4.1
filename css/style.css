@@ -187,10 +187,13 @@ section {
 }
 
 .price,
-.date,
-.title {
+.date {
     margin-top: auto;
     margin-bottom: 0;
+    font-weight: 600;
+}
+
+.title {
     font-weight: 600;
 }
 
