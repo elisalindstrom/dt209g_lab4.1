@@ -123,6 +123,10 @@ section {
     text-align: center;
 }
 
+.page-header-section {
+    padding-top: 10rem;
+}
+
 /* HERO */
 .hero {
     position: relative;
@@ -190,10 +194,19 @@ section {
     padding: 4rem 0;
 }
 
+.footer img {
+    max-width: 150px;
+}
+
 .footer-contact {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 1rem;
+}
+
+.footer-contact p {
+    margin-bottom: 0;
 }
 
 /* MOBIL */
